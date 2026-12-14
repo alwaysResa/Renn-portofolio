@@ -1,0 +1,34 @@
+:root {
+  /* Color: warm near-black, paper ink, one amber accent used only for state. */
+  --bg: #121110;
+  --bg-raised: #191816;
+  --ink: #edeae4;
+  --ink-muted: #9a968d;
+  --ink-faint: #8a857c;
+  --line: #2b2925;
+  --line-strong: #3b3832;
+  --accent: #ff6b2c;
+  --accent-contrast: #121110;
+
+  /* Type */
+  --font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-body: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --text-mono: 0.6875rem;
+  --text-small: 0.875rem;
+  --text-body: 1rem;
+  --text-lede: clamp(1.0625rem, 1.4vw, 1.25rem);
+  --text-section: clamp(2rem, 4.5vw, 3.5rem);
+  --text-hero: clamp(3.75rem, 13vw, 11rem);
+  --text-contact: clamp(2.5rem, 7vw, 6rem);
+
+  /* Space */
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --max: 1240px;
+  --section-y: clamp(4rem, 9vw, 7.5rem);
+  --gap: clamp(1.5rem, 4vw, 3rem);
+
+  --radius: 2px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
